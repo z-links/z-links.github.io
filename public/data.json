@@ -117,6 +117,37 @@
                 "url": "https://nigamsaksham.github.io/UIETScripts/cse-s204_notes.html"
             }
         ]
+    },
+    {
+        "type": "category",
+        "text": "Semester 5",
+        "children": [
+            {
+                "type": "link",
+                "text": "DBMS Notes by Pragya Mam",
+                "url": "https://nigamsaksham.github.io/UIETScripts/cse-s301_notes.html"
+            },
+            {
+                "type": "link",
+                "text": "DAA Notes by Hrishabh Sir",
+                "url": "https://nigamsaksham.github.io/UIETScripts/cse-s302_notes.html"
+            },
+            {
+                "type": "link",
+                "text": "Microprocessor Notes by Sheshmani Sir",
+                "url": "https://nigamsaksham.github.io/UIETScripts/cse-s303_notes.html"
+            },
+            {
+                "type": "link",
+                "text": "TOC Notes by Shubhendra Sir",
+                "url": "https://nigamsaksham.github.io/UIETScripts/cse-s304_notes.html"
+            },
+            {
+                "type": "link",
+                "text": "Economics Notes by Vinita Mam",
+                "url": "https://nigamsaksham.github.io/UIETScripts/hss-s301_notes.html"
+            }
+        ]
     }
    
 ]
